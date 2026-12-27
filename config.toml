@@ -1,4 +1,4 @@
-baseURL = "https://the-architechie.github.io/the-architechie"
+baseURL = "https://the-architechie.github.io/the-architechie/"
 languageCode = "en-us"
 title = "the-architechie"
 theme = "ezhil"
@@ -26,22 +26,22 @@ summaryLength = 20
 
 [[menu.main]]
 name = "Home"
-url = "/"
+pageRef = "/"
 weight = 1
 
 [[menu.main]]
 name = "All posts"
-url = "/posts"
+pageRef = "/posts"
 weight = 2
 
 [[menu.main]]
 name = "About"
-url = "/about"
+pageRef = "/about"
 weight = 3
 
 [[menu.main]]
 name = "Tags"
-url = "/tags"
+pageRef = "/tags"
 weight = 4
 
 [[params.social]]
@@ -52,7 +52,7 @@ url = "https://github.com/the-architechie"
 [[params.social]]
 name = "RSS"
 icon = "rss"
-url = "/index.xml"
+url = "index.xml"
 
 [taxonomies]
    tag = "tags"
