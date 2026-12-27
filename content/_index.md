@@ -8,4 +8,4 @@ As a self-taught engineer, I believe it is not enough to just learn how to build
 
 In this space, I share my journey as I recreate and reverse-engineer distributed systems, languages, and OS concepts.
 
-[More about me](about/) · [All posts](posts/) · [GitHub](https://github.com/the-architechie)
+[More about me](about/) · [All posts](posts/) · [GitHub](https://github.com/the-architechie) · [Privacy](privacy/)
